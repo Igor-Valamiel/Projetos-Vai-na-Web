@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <h2>
+            Formularios
+        </h2>
+        <form action="">
+
+            <!--form: é o container principal do formulario. Ele guarda todds os campos do formulario-->
+            <!--action: é o atributo que define para onde os dados do formulario serao enviados-->
+
+
+            <fieldset>
+    <legend>Dados Pessoais</legend>
+<DIV>
+    <label for="nome">Nome:</label>
+<!--label: é o elemento que define um rotulo para um campo do formulario. Ele melhora a acessibilidade e usabilidade do formulario-->
+<!--for: é o atributo que associa o rotulo ao campo correspondente, vinculando o id do campo ao atributo for do label-->
+<input type="text" id="nome" name="nome" required/>
+<!--input: é o elemento que cria um campo de entrada de dados no formulario-->
+<!--type: é o atributo que define o tipo de campo de entrada, como text, email, password, etc-->
+<!--id: é o atributo que fornece um identificador unico para o campo, usado para associar o rotulo-->
+<!--name: é o atributo que define o nome do campo, usado para identificar os dados enviados-->
+<!--required: é o atributo que torna o campo obrigatorio, impedindo o envio do formulario se estiver vazio-->
+</DIV>
+
+<DIV>   
+<label for="email">Email:</label>
+<input type="email" id="email" name="email" required  placeholder="exemplo@gmail.com"/>  
+</DIV>
+
+<DIV>
+<label for=datadenascimento>Data de nascimento</label>
+<input type="date" id="data de nascimento" name="data de nascimento" required/>
+</DIV>
+
+<div>
+<label for="Estado">Estado</label>
+<select id="estado" name="estado" required>
+    <option value="">Selecione um estado</option>
+    <option value="SP">São Paulo</option>
+    <option value="RJ">Rio de Janeiro</option>
+    <option value="MG">Minas Gerais</option>
+    <option value="ES">Espirito Santo</option>
+</select>
+</div>
+<div>
+<label for="senha">Senha</label>
+<input type="password" id="senha" name="senha" required/>
+</div>
+
+<div>
+<button type="submit">Enviar</button>
+<!--button: é o elemento que cria um botao no formulario-->
+<!--type="submit": é o atributo que define o botao como um botao de envio do formulario-->
+</div>
+</fieldset>
+
+<fieldset>
+    <legend>Preferencias</legend>
+
+    <div>
+        
+        <input type="checkbox" id="noticias" name="noticias"/>
+        <!--checkbox serve para multiplas informações-->
+        <label for="noticias">Desejo receber noticias por email</label>
+    </div>
+    <div>
+        <input type="checkbox" id="noticias" name="noticias"/> 
+        <label for="noticias">Desejo receber notícias por wpp</label>
+    </div>
+<div>
+        <input type="checkbox" id="noticias" name="noticias"/> 
+        <label for="noticias">Não desejo receber notícias</label>
+    </div>
+
+
+    <div>
+        <p>Genero:</p>
+        <input type="radio" id="masculino" name="genero" required/>
+        <label for="masculino">Masculino</label>
+
+        <input type="radio" id="feminino" name="genero"  required/>
+        <label for="feminino">Feminino</label>
+    </div>
+
+    <div>
+        <!--o imput do tipo radio serve para opções exclusivas, cabe ressaltar que o name e o value devem ter atenção redobrada.-->
+        <p>Qual a opção de curso?</p>
+        <input type="radio" id="noturno" name="turno" required/>
+        <label for="noturno">Noturno</label>
+
+        <input type="radio" id="matutino" name="turno" required/>
+        <label for="matutino">Matutino</label>
+
+        <input type="radio" id="vespertino" name="turno" required/>
+        <label for ="vespertino">Vespertino</label>
+
+    </div>
+</fieldset>
+
+</form>
+    </header>
+</body>
+</html>
